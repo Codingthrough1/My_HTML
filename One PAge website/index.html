@@ -1,0 +1,233 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My One Page Website</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f3f4f6;
+            color: #333;
+        }
+
+        nav {
+            background-color: #0f172a;
+            padding: 18px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 18px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        #home {
+            background-color: #e0f2fe;
+            padding: 80px 20px;
+        }
+
+        #about {
+            background-color: #fef3c7;
+        }
+
+        #video {
+            background-color: #dcfce7;
+        }
+
+        #contact {
+            background-color: #fae8ff;
+        }
+
+        h1, h2 {
+            color: #0f172a;
+        }
+
+        h1 {
+            font-size: 36px;
+        }
+
+        p {
+            max-width: 700px;
+            margin: 15px auto;
+            line-height: 1.7;
+        }
+
+        .gallery {
+            margin-top: 30px;
+        }
+
+        .gallery img {
+            width: 280px;
+            height: 190px;
+            object-fit: cover;
+            margin: 10px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        }
+
+        iframe {
+            max-width: 100%;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+
+        form {
+            background-color: white;
+            display: inline-block;
+            padding: 30px;
+            border-radius: 12px;
+            margin-top: 20px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        input, textarea {
+            width: 280px;
+            padding: 10px;
+            margin-top: 8px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        input[type="submit"] {
+            background-color: #0f172a;
+            color: white;
+            border: none;
+            padding: 12px;
+            cursor: pointer;
+            font-weight: bold;
+            border-radius: 6px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #2563eb;
+        }
+
+        footer {
+            background-color: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+
+        footer p {
+            margin: 0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">Gallery</a>
+        <a href="#video">Video</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <h1>Welcome to My One-Page Website!</h1>
+
+        <p>
+            Hello and welcome to my website! This is a simple website
+            created using HTML and CSS. It includes different sections,
+            pictures, a video, and a contact form. You can use the
+            navigation menu to explore the page.
+        </p>
+    </section>
+
+    <!-- Pictures Section -->
+    <section id="about">
+        <h2>My Picture Gallery</h2>
+
+        <p>
+            Here are some beautiful pictures of nature, travel, and
+            beautiful places. I enjoy exploring different places
+            and appreciating the beauty around us.
+        </p>
+
+        <div class="gallery">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600"
+                 alt="Beautiful mountain landscape">
+
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600"
+                 alt="Beautiful nature scenery">
+
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600"
+                 alt="Beautiful lake and mountains">
+        </div>
+    </section>
+
+    <!-- Video Section -->
+    <section id="video">
+        <h2>My Favorite Video</h2>
+
+        <p>
+            Watch this video and enjoy a little break while exploring
+            my website.
+        </p>
+
+        <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/ScMzIvxBSi4"
+            title="Embedded YouTube Video"
+            allowfullscreen>
+        </iframe>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <p>
+            Have a question or want to get in touch?
+            Fill out the form below.
+        </p>
+
+        <form>
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your name" required>
+            <br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+            <br><br>
+
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="5"
+                      placeholder="Write your message here"
+                      required></textarea>
+            <br><br>
+
+            <input type="submit" value="Send Message">
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My One Page Website. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+```
